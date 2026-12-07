@@ -1,0 +1,91 @@
+/* =========================================
+   CONTENEDOR PRINCIPAL (CENTRADITO Y LIMPIO)
+   ========================================= */
+.form-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px; /* Bordes suaves */
+    max-width: 400px; /* Un ancho cómodo */
+    margin: 50px auto; /* Centrado automático en la pantalla */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05); /* Sombra clara */
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Título */
+.form-container h2 {
+    color: #2c3e50;
+    margin-bottom: 25px;
+    font-weight: 700;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+/* =========================================
+   GRUPOS DE FORMULARIO (ALINEACIÓN VERTICAL)
+   ========================================= */
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column; /* Label arriba, Input abajo */
+}
+
+.form-container label {
+    font-size: 0.85rem;
+    color: #7f8c8d;
+    margin-bottom: 8px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Estilo de los Inputs */
+.form-container input {
+    padding: 12px 15px;
+    border: 1px solid #dcdde1;
+    border-radius: 8px;
+    font-size: 1rem;
+    color: #2f3640;
+    background-color: #fcfcfc;
+    transition: all 0.3s ease;
+}
+
+/* Efecto al seleccionar el input */
+.form-container input:focus {
+    outline: none;
+    border-color: #3498db;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(52, 152, 219, 0.1);
+}
+
+/* =========================================
+   BOTÓN MODERNO
+   ========================================= */
+.btn-submit {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    margin-top: 10px;
+    box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Hover: Cuando pasas el ratón */
+.btn-submit:hover {
+    transform: translateY(-3px); /* Pequeña elevación */
+    box-shadow: 0 8px 20px rgba(52, 152, 219, 0.4);
+}
+
+/* Active: Cuando haces clic */
+.btn-submit:active {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(52, 152, 219, 0.2);
+}
